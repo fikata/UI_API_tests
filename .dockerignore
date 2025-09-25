@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+
+# Git
+.git/
+.gitignore
+
+# Pytest / Allure artifacts
+.allure/
+allure-results/
+allure-report/
+.cache/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (if present)
+node_modules/
